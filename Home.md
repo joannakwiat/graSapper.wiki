@@ -26,7 +26,10 @@ Kable - Do każdej bomby będzie docierać jeden lub kilka kabli, które po wej�
 4. Lista dostępnych instrukcji:
 
 -instrukcje kierunkowe - mają określać w jakim kierunku postać gracza ma przejść
+
 -instrukcje obrotu - odpowiadają za obrót postaci gracza w lewo lub prawo
+
 -instrukcja rozbrajania - postać ma rozbroić bombę która znajduje się tuż przed nią
+
 -instrukcja przecinania - postać ma przeciąć kabel, który stoi przed nim
  

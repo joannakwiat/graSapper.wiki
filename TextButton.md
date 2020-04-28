@@ -18,7 +18,7 @@ Jest to klasa odpowiedzialna za Przyciski, które jako swoje tło przyjmuje poda
  - [TextPaint](https://developer.android.com/reference/android/text/TextPaint) paint: zmienna przechowująca parametry przycisku
 
 ### **Konstruktory**:
- - TextButton([Context](https://developer.android.com/reference/android/content/Context) context, [String](https://developer.android.com/reference/java/lang/String) text, int x, int y, int font, int color, int fontSize, int width): Konstruktor tworzący obiekt typu Button, w pozycji x i y (lewy górny róg), który posiada jako swoje tło podany tekst, będzie przyjmować odpowiedni font z folderu res, nadawał tekstowi kolor i tworzył tekst o podanym rozmiarze. Jeżeli tekst przekroczy długość podana w zmienne width, to przejdzie do nowej linii.
+ - TextButton([Context](https://developer.android.com/reference/android/content/Context) context, [String](https://developer.android.com/reference/java/lang/String) text, int x, int y, int font, int color, int fontSize, int width): Konstruktor tworzący obiekt typu TextButton, w pozycji x i y (lewy górny róg), który posiada jako swoje tło podany tekst, będzie przyjmować odpowiedni font z folderu res, nadawał tekstowi kolor i tworzył tekst o podanym rozmiarze. Jeżeli tekst przekroczy długość podana w zmienne width, to przejdzie do nowej linii.
 
 ### **Metody**:
  - boolean isClicked(float clickedX, float clickedY): metoda, która sprawdza czy miejsce o podanych współrzędnych zawiera obiekt typu Button i zwraca odpowiednia wartość logiczną 

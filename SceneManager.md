@@ -1,12 +1,12 @@
 # **Opis obiektu typu SceneManager**
 
-Jest to klasa, której obiekt ma za zadanie obsługę tego, która scena powinna być odtwarzana, jak i dbanie o prawodłowe obsługiwanie scen i ich kolejność. W nim również jest przechowywana informacja o kolejność scen.
+Jest to klasa, której obiekt ma za zadanie obsługę tego, która scena powinna być odtwarzana, jak i dbanie o prawidłowe obsługiwanie scen i ich kolejność. W nim również jest przechowywana informacja o kolejność scen.
 
 **Dodawanie nowych scen**
 Aby dodać nową scenę należy w konstruktorze tego obiektu dodać nowy element do listy scen, kolejność w kodzie będzie odpowiadać numerowi sceny licząc od 0 
 
 **Pola**
- - ArrayList<Scene> scanes: Lista scen, do której będą dodawane kolejne obierktu typu Scene
+ - ArrayList<Scene> scanes: Lista scen, do której będą dodawane kolejne obiektu typu Scene
  - static int ACTIVE_SCENE: Zmienna typu całkowitego, odpowiedzialna za zmienianie aktualnie wyświetlanej sceny
 
 **Metody**

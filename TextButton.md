@@ -1,6 +1,6 @@
 # **Opis obiektu typu TextButton**
 
-Jest to klasa odpowiedzialna za Przyciski, które jako swoje tło przyjmują obiekt typu Bitmap. Sama klasa Button jest klasą z której będą dziedziczyły inne klasy, a ten obiekt ma za zadanie obsługę wszystkich czynności wspólnych dla wszystkich Przycisków.
+Jest to klasa odpowiedzialna za Przyciski, które jako swoje tło przyjmuje podany tekst. Sama klasa TextButton jest klasą z której będą dziedziczyły inne klasy, a ten obiekt ma za zadanie obsługę wszystkich czynności wspólnych dla wszystkich Przycisków.
 
 ## **Pochodne klasy TextButton**
  - NavigationTextButton

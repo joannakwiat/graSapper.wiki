@@ -10,12 +10,12 @@ Silnik ma zawierać takie elementy jak:
  - proste animacje
 
 # **Opis obiektów**
- - Scene
- - SceneManager 
- - Button
- - Sprite
- - TextButton
- - Text
+ - [Scene](https://github.com/joannakwiat/graSapper/wiki/Scene)
+ - [SceneManager](https://github.com/joannakwiat/graSapper/wiki/SceneManager)
+ - [Button](https://github.com/joannakwiat/graSapper/wiki/Button)
+ - [Sprite](https://github.com/joannakwiat/graSapper/wiki/Sprite)
+ - [TextButton](https://github.com/joannakwiat/graSapper/wiki/TextButton)
+ - [Text](https://github.com/joannakwiat/graSapper/wiki/Text)
 
 # **ChangeLog**
 

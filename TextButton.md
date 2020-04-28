@@ -1,0 +1,28 @@
+# **Opis obiektu typu TextButton**
+
+Jest to klasa odpowiedzialna za Przyciski, które jako swoje tło przyjmują obiekt typu Bitmap. Sama klasa Button jest klasą z której będą dziedziczyły inne klasy, a ten obiekt ma za zadanie obsługę wszystkich czynności wspólnych dla wszystkich Przycisków.
+
+## **Pochodne klasy TextButton**
+ - NavigationTextButton
+ - ExitTextButton
+
+### **Pola**:
+ - [String](https://developer.android.com/reference/java/lang/String) text: zmienna przechwoująca informacje o tekście
+ - [StaticLayout](https://developer.android.com/reference/android/text/StaticLayout) staticLayout: zmienna która ma wyświtlać tekst
+ - [StaticLayout.Builder](https://developer.android.com/reference/android/text/StaticLayout.Builder) staticLayoutBuild: Zmienna do przechowywania classy do budowania obiektu do wyświetlania tekstu
+ - int x: współrzędna obiektu na osi X
+ - int y: współrzędna na osi Y
+ - int width: szerokość przycisku
+ - int height: wysokośc przycisku
+ - boolean clicked: zmienna określająca czy przycisk został wciśnięty
+ - [Paint](https://developer.android.com/reference/android/graphics/Paint) paint: zmienna przechowująca parametry przycisku
+
+### **Konstruktory**:
+ - TextButton([Context](https://developer.android.com/reference/android/content/Context) context, [String](https://developer.android.com/reference/java/lang/String) text, int x, int y, int font, int color, int fontSize, int width): Konstruktor tworzący obiekt typu Button, w pozycji x i y (lewy górny róg), który posiada jako swoje tło podany tekst, będzie przyjmować odpowiedni font z folderu res, nadawał tekstowi kolor i tworzył tekst o podanym rozmiarze. Jeżeli tekst przekroczy długość podana w zmienne width, to przejdzie do nowej linii.
+
+### **Metody**:
+ - boolean isClicked(float clickedX, float clickedY): metoda, która sprawdza czy miejsce o podanych współrzędnych zawiera obiekt typu Button i zwraca odpowiednia wartość logiczną 
+ - void setClicked(boolean c): metoda, która ustawia zmienna clicked w zależności od zmiennej c podanej jako parametr
+ - void update(): metoda w której ma zostać napisany kod, który ma zostać wykonany po kliknięciu na dany przycisk
+ - void reciveTouch([MotionEvent](https://developer.android.com/reference/android/view/MotionEvent) event): metoda, która ma odbierać czy obiekt typu Button został naciśnięty
+ - void draw([Canvas](https://developer.android.com/reference/android/graphics/Canvas) canvas): metoda odpowiedzialna za narysowanie przycisku na ekranie

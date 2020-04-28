@@ -21,8 +21,8 @@ Jest to klasa odpowiedzialna za Przyciski, które jako swoje tło przyjmuje poda
  - TextButton([Context](https://developer.android.com/reference/android/content/Context) context, [String](https://developer.android.com/reference/java/lang/String) text, int x, int y, int font, int color, int fontSize, int width): Konstruktor tworzący obiekt typu TextButton, w pozycji x i y (lewy górny róg), który posiada jako swoje tło podany tekst, będzie przyjmować odpowiedni font z folderu res, nadawał tekstowi kolor i tworzył tekst o podanym rozmiarze. Jeżeli tekst przekroczy długość podana w zmienne width, to przejdzie do nowej linii.
 
 ### **Metody**:
- - boolean isClicked(float clickedX, float clickedY): metoda, która sprawdza czy miejsce o podanych współrzędnych zawiera obiekt typu Button i zwraca odpowiednia wartość logiczną 
+ - boolean isClicked(float clickedX, float clickedY): metoda, która sprawdza czy miejsce o podanych współrzędnych zawiera obiekt typu TextButton i zwraca odpowiednia wartość logiczną 
  - void setClicked(boolean c): metoda, która ustawia zmienna clicked w zależności od zmiennej c podanej jako parametr
  - void update(): metoda w której ma zostać napisany kod, który ma zostać wykonany po kliknięciu na dany przycisk
- - void reciveTouch([MotionEvent](https://developer.android.com/reference/android/view/MotionEvent) event): metoda, która ma odbierać czy obiekt typu Button został naciśnięty
+ - void reciveTouch([MotionEvent](https://developer.android.com/reference/android/view/MotionEvent) event): metoda, która ma odbierać czy obiekt typu TextButton został naciśnięty
  - void draw([Canvas](https://developer.android.com/reference/android/graphics/Canvas) canvas): metoda odpowiedzialna za narysowanie przycisku na ekranie

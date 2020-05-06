@@ -26,3 +26,8 @@ Silnik ma zawierać takie elementy jak:
  - dodanie obiektu typu TextButton
  - dodanie obiektu typu Sprite
  - dodanie obiektu typu Text
+
+**version 0.2.0**
+ - dodanie prostej obsługi muzyki grającej w tle
+ - dodanie odtwarzanie prostych dźwięków
+ - dodanie odtwarzania prostych animacji z poruszaniem się i zmianą spritów

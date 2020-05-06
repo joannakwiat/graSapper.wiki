@@ -12,12 +12,14 @@ Jest to klasa odpowiedzialna za Przyciski, które jako swoje tło przyjmują obi
  - int y: współrzędna na osi Y
  - int width: szerokość przycisku
  - int height: wysokośc przycisku
+ - int activeMusicToChange: wskazuje na numer muzyki, która ma być grana po zmianie sceny
  - boolean clicked: zmienna określająca czy przycisk został wciśnięty
  - [Paint](https://developer.android.com/reference/android/graphics/Paint) paint: zmienna przechowująca parametry przycisku
 
 ### **Konstruktory**:
- - Button([Bitmap](https://developer.android.com/reference/android/graphics/Bitmap) bitmap, int x, int y): Konstruktor tworzący obiekt typu Button, w pozycji x i y (lewy górny róg), który posiada jako swoje tło obraz ze zmienne bitmap.
- - Button([Bitmap](https://developer.android.com/reference/android/graphics/Bitmap) bitmap, int x, int y, int width, int height): Konstruktor tworzący obiekt typu Button, w pozycji x i y (lewy górny róg), który posiada jako swoje tło obraz ze zmienne bitmap, obiekt zostanie przeskalowany do podanej szerokości i wysokości.
+ - Button([Context](https://developer.android.com/reference/android/content/Context) context, [Bitmap](https://developer.android.com/reference/android/graphics/Bitmap) bitmap, int x, int y): Konstruktor tworzący obiekt typu Button, w pozycji x i y (lewy górny róg), który posiada jako swoje tło obraz ze zmienne bitmap.
+ - Button([Context](https://developer.android.com/reference/android/content/Context) context, [Bitmap](https://developer.android.com/reference/android/graphics/Bitmap) bitmap, int x, int y, int width, int height): Konstruktor tworzący obiekt typu Button, w pozycji x i y (lewy górny róg), który posiada jako swoje tło obraz ze zmienne bitmap, obiekt zostanie przeskalowany do podanej szerokości i wysokości.
+ - Button([Context](https://developer.android.com/reference/android/content/Context) context, [Bitmap](https://developer.android.com/reference/android/graphics/Bitmap) bitmap, int x, int y, int width, int height, int changeActiveMusic): Konstruktor tworzący obiekt typu Button, w pozycji x i y (lewy górny róg), który posiada jako swoje tło obraz ze zmienne bitmap, obiekt zostanie przeskalowany do podanej szerokości i wysokości. po naciśnięciu przycisku z tym konstruktorem, muzyki odtwarzana w tle zostanie zmieniona na odpowiadający jej numer
 
 ### **Metody**:
  - boolean isClicked(float clickedX, float clickedY): metoda, która sprawdza czy miejsce o podanych współrzędnych zawiera obiekt typu Button i zwraca odpowiednia wartość logiczną 

@@ -16,6 +16,8 @@ Silnik ma zawierać takie elementy jak:
  - [Sprite](https://github.com/joannakwiat/graSapper/wiki/Sprite)
  - [TextButton](https://github.com/joannakwiat/graSapper/wiki/TextButton)
  - [Text](https://github.com/joannakwiat/graSapper/wiki/Text)
+ - [MusicManager](https://github.com/joannakwiat/graSapper/wiki/MusicManager)
+ - [Animation](https://github.com/joannakwiat/graSapper/wiki/Animation)
 
 # **ChangeLog**
 
